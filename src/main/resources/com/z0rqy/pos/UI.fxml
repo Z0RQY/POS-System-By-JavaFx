@@ -1,0 +1,59 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<?import javafx.geometry.*?>
+<?import javafx.scene.control.*?>
+<?import javafx.scene.layout.*?>
+
+<TabPane fx:id="mainPane" maxHeight="-Infinity" maxWidth="-Infinity" minHeight="-Infinity" minWidth="-Infinity" prefHeight="600.0" prefWidth="800.0" tabClosingPolicy="UNAVAILABLE" xmlns="http://javafx.com/javafx/17.0.12" xmlns:fx="http://javafx.com/fxml/1" fx:controller="com.z0rqy.pos.UIController">
+  <tabs>
+    <Tab text="Home">
+      <content>
+        <AnchorPane minHeight="0.0" minWidth="0.0" prefHeight="180.0" prefWidth="200.0">
+               <children>
+                  <TableView fx:id="table" focusTraversable="false" layoutX="20.0" layoutY="77.0" prefHeight="450.0" prefWidth="760.0">
+                    <columns>
+                      <TableColumn fx:id="productNameCol" editable="false" prefWidth="420.0" text="Product Name" />
+                      <TableColumn fx:id="productPriceCol" editable="false" prefWidth="170.0" text="Price" />
+                        <TableColumn fx:id="productCountCol" editable="false" prefWidth="170.0" text="Count" />
+                    </columns>
+                  </TableView>
+                  <TextField fx:id="qrCodeField" layoutX="20.0" layoutY="14.0" prefHeight="25.0" prefWidth="760.0" promptText="Product Qr Code">
+                     <padding>
+                        <Insets right="5.0" />
+                     </padding></TextField>
+                  <Label fx:id="checkOutLabel" layoutX="20.0" layoutY="527.0" prefHeight="30.0" prefWidth="490.0" text="Price : 0.0" />
+                  <Button fx:id="checkOutButton" layoutX="712.0" layoutY="530.0" mnemonicParsing="false" text="check out" />
+                  <Button fx:id="removeFromTheTable" layoutX="20.0" layoutY="46.0" mnemonicParsing="false" text="Remove" />
+               </children></AnchorPane>
+      </content>
+    </Tab>
+    <Tab text="Add Products">
+      <content>
+        <AnchorPane minHeight="0.0" minWidth="0.0" prefHeight="180.0" prefWidth="200.0">
+               <children>
+                  <TextField fx:id="productQrCodeField" layoutX="326.0" layoutY="190.0" promptText="Product QR Code" />
+                  <TextField fx:id="productNameField" layoutX="326.0" layoutY="235.0" promptText="Product Name" />
+                  <TextField fx:id="productPriceField" layoutX="326.0" layoutY="276.0" promptText="Product Price" />
+                  <TextField fx:id="productCountField" layoutX="326.0" layoutY="318.0" promptText="Product Count" />
+                  <Button fx:id="addProductButton" layoutX="359.0" layoutY="372.0" mnemonicParsing="false" text="Add Product" />
+               </children></AnchorPane>
+      </content>
+    </Tab>
+      <Tab text="Inventory">
+          <content>
+              <AnchorPane minHeight="0.0" minWidth="0.0" prefHeight="180.0" prefWidth="200.0">
+               <children>
+                  <TableView fx:id="table2" layoutX="20.0" layoutY="50.0" prefHeight="500.0" prefWidth="760.0">
+                    <columns>
+                      <TableColumn fx:id="inventoryProductName" prefWidth="420.0" text="Product Name" />
+                      <TableColumn fx:id="inventoryProductPrice" prefWidth="170.0" text="Price" />
+                        <TableColumn fx:id="inventoryProductCount" prefWidth="170.0" text="Count" />
+                    </columns>
+                  </TableView>
+                  <Button fx:id="editButton" layoutX="20.0" layoutY="14.0" mnemonicParsing="false" text="Update Product" />
+                  <Button fx:id="deleteButton" layoutX="126.0" layoutY="14.0" mnemonicParsing="false" text="Delete Product" />
+               </children></AnchorPane>
+          </content>
+      </Tab>
+  </tabs>
+</TabPane>
